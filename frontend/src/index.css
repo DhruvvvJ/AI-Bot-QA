@@ -1,0 +1,25 @@
+:root {
+  --bg: #ffffff;
+  --bg-secondary: #f0f0f0;
+  --text: #1a1a1a;
+  --text-muted: #888;
+  --border: #ddd;
+  --user-bubble: #1a1a1a;
+  --user-text: #ffffff;
+}
+
+[data-theme="dark"] {
+  --bg: #1a1a1a;
+  --bg-secondary: #2a2a2a;
+  --text: #ffffff;
+  --text-muted: #aaa;
+  --border: #444;
+  --user-bubble: #3a3a3a;
+  --user-text: #ffffff;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.2s, color 0.2s;
+}

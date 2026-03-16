@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.pytest_cache/
+data/
+*.pyc
+evaluation_report.json
+manual_evaluation_report.json
